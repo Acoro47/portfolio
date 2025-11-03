@@ -1,0 +1,112 @@
+/* Paleta base */
+
+:root {
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --border-card: #334155;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --accent: #22c55e;
+  --accent-hover: #16a34a;
+}
+
+/* Fondo y texto global */
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* Ajustes básicos */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Cards */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  color: var(--text-main);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.card-title {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.card-text {
+  color: var(--text-muted);
+}
+
+/* Listados */
+.list-group-item {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-card);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #263445;
+}
+
+.list-group-item.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #0b121c;
+  font-weight: 600;
+}
+
+/* Botones */
+.btn-primary,
+.btn-success {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #0b121c;
+}
+.btn-primary:hover,
+.btn-success:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: #071017;
+}
+
+/* Variante outline */
+.btn-outline-primary {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.btn-outline-primary:hover {
+  background-color: var(--accent);
+  color: #0b121c;
+}
+
+/* Títulos y Subtítulos */
+h1,
+h2,
+h3,
+h5 {
+  color: var(--text-main);
+}
+
+header h1 {
+  letter-spacing: 0.2px;
+  font-weight: 700;
+}
+
+header h3,
+.text-muted {
+  color: var(--text-muted) !important;
+}
